@@ -1,0 +1,15 @@
+.env
+need_compaction.md
+CLAUDE.md
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+.DS_Store
